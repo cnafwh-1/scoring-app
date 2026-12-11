@@ -1,0 +1,13 @@
+{
+  "name": "anonymous-scoring-system",
+  "version": "2.0.0",
+  "private": true,
+  "description": "匿名评审打分系统（专家端 + 后台管理），支持本地文件与 Supabase 云端存储",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
